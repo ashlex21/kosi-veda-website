@@ -599,6 +599,8 @@ body.past-hero .btn.ghost,
   text-align: center;
 }
 
+.path .section-lede,
+.mosaic .section-lede,
 .grades .section-lede {
   margin-left: auto;
   margin-right: auto;

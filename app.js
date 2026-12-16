@@ -67,6 +67,29 @@ function wireUi() {
   });
 }
 
+function wireInquiry() {
+  const form = document.getElementById("inquire-form");
+  if (!form) return;
+
+  form.querySelector("[data-close]")?.addEventListener("click", () => {
+    form.closest("dialog").close();
+  });
+
+  form.addEventListener("submit", () => {
+    const note = form.elements.note.value.trim();
+    const email = form.elements.email.value.trim();
+    const message = [
+      "Hi Kosi Veda, I want to inquire about makhana.",
+      note,
+      email && `Email: ${email}`,
+    ]
+      .filter(Boolean)
+      .join("\n\n");
+    window.open(`https://wa.me/916201896196?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    form.reset();
+  });
+}
+
 function closeNav() {
   document.body.classList.remove("nav-open");
   const toggle = document.getElementById("nav-toggle");
@@ -129,6 +152,7 @@ function wireReveal() {
 
 async function boot() {
   wireUi();
+  wireInquiry();
   wireNav();
   wireReveal();
   ensureHeroVideo();

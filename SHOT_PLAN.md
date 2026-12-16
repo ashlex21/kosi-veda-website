@@ -2,7 +2,7 @@
 
 **Style Anchor:** natural-light documentary photograph of Bihar wetland makhana culture — warm clay, lotus-pond greens, soft morning mist, linen and brass accents, gentle film grain.
 
-**Brand:** Kosi Veda — premium makhana (fox nuts / lotus seeds) from the Kosi wetlands. Heritage craft, clean nutrition, ritual snacking.
+**Brand:** Kosi Veda — premium makhana (fox nuts, *Euryale ferox*) from the Kosi wetlands. Heritage craft, clean nutrition, ritual snacking.
 
 **Typography:** Fraunces (display serif) + Instrument Sans (body). Ink: deep river `#1A1612` on mist linen `#F3EDE3`. Accent: lotus clay `#C45A2C`.
 
