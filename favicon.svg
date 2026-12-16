@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kosi Veda lotus">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3d342c"/>
+      <stop offset="1" stop-color="#181410"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="-22" x2="0" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8ef"/>
+      <stop offset="0.55" stop-color="#f0c9a8"/>
+      <stop offset="1" stop-color="#c45a2c"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="-14" x2="0" y2="4" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8b48a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g transform="translate(32 38)">
+    <!-- back petals -->
+    <ellipse cx="0" cy="-10" rx="7.5" ry="18" fill="url(#petal)" transform="rotate(-52)" opacity="0.92"/>
+    <ellipse cx="0" cy="-10" rx="7.5" ry="18" fill="url(#petal)" transform="rotate(52)" opacity="0.92"/>
+    <ellipse cx="0" cy="-10" rx="7.5" ry="18" fill="url(#petal)" transform="rotate(-90)" opacity="0.88"/>
+    <ellipse cx="0" cy="-10" rx="7.5" ry="18" fill="url(#petal)" transform="rotate(90)" opacity="0.88"/>
+    <!-- front petals -->
+    <ellipse cx="0" cy="-11" rx="8" ry="19.5" fill="url(#petal)" transform="rotate(-26)"/>
+    <ellipse cx="0" cy="-11" rx="8" ry="19.5" fill="url(#petal)" transform="rotate(26)"/>
+    <ellipse cx="0" cy="-12" rx="8.5" ry="20.5" fill="url(#inner)"/>
+    <!-- seed center -->
+    <ellipse cx="0" cy="1" rx="5" ry="3.4" fill="#fff6ea"/>
+    <circle cx="0" cy="0.6" r="1.7" fill="#c45a2c"/>
+  </g>
+</svg>

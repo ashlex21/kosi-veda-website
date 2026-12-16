@@ -1,0 +1,10 @@
+{
+  "name": "kosi-veda-website",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Kosi Veda — scroll-driven 2.5D makhana brand story",
+  "scripts": {
+    "dev": "python3 -m http.server 5177",
+    "start": "python3 -m http.server 5177"
+  }
+}

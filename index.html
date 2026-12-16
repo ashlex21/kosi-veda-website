@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kosi Veda · Makhana from Purnea</title>
+  <meta name="description" content="Hand-roasted makhana from Purnea. Clean crunch, wetland craft, ritual snacking for homes, cafés, and shelves." />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <meta name="theme-color" content="#2f2922" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;0,9..144,700;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="stage-loader" aria-live="polite">
+    <p class="loader-brand">Kosi Veda</p>
+    <p class="loader-note">From Purnea wetlands…</p>
+  </div>
+  <script>
+    setTimeout(function () {
+      var el = document.getElementById("stage-loader");
+      if (el) el.classList.add("is-gone");
+    }, 600);
+  </script>
+
+  <header class="chrome" id="chrome">
+    <a class="wordmark" href="#top">Kosi Veda</a>
+    <nav class="chrome-nav" id="chrome-nav" aria-label="Primary">
+      <a href="#story">Story</a>
+      <a href="#origin">Origin</a>
+      <a href="#craft">Craft</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#grades">Grades</a>
+      <a href="#packs">Packs</a>
+    </nav>
+    <div class="chrome-actions">
+      <button type="button" class="btn solid chrome-inquire" data-open="inquire">Inquire</button>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="chrome-nav"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <section id="top" class="hero-track">
+    <div class="hero" aria-label="Hero">
+      <div class="hero-media" id="hero-media">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="./assets/creatives/hero-pond.webp?v=8"
+          aria-label="Misty makhana pond near Purnea at dawn"
+        >
+          <source src="./assets/video/hero-wetland.mp4?v=seamless" type="video/mp4" />
+        </video>
+        <div class="hero-veil" aria-hidden="true"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Makhana · Purnea, Bihar</p>
+        <h1>Kosi Veda</h1>
+        <p class="hero-lede">Hand-roasted lotus seeds from Purnea wetlands: pond water, clay fire, clean crunch.</p>
+      </div>
+      <a class="hero-scroll" href="#story">Scroll</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="story" class="intro reveal">
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow">The house</p>
+          <h2>A makhana house rooted in Purnea, not a snack factory.</h2>
+        </div>
+        <p class="intro-body">
+          Kosi Veda works the long way from Purnea ponds: wetland harvest, slow dry, clay roast.
+          The result is light, white, and crisp for evening bowls, café menus, and shelves that care where food begins.
+        </p>
+      </div>
+      <div class="stat-row" aria-label="Highlights">
+        <div>
+          <strong>Purnea origin</strong>
+          <span>Floodplain growers we know by name</span>
+        </div>
+        <div>
+          <strong>Small-batch roast</strong>
+          <span>Clay heat, no oil bath</span>
+        </div>
+        <div>
+          <strong>Clean crunch</strong>
+          <span>Protein-rich daily ritual</span>
+        </div>
+        <div>
+          <strong>Shelf ready</strong>
+          <span>Retail · café · gifting</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="origin" class="feature reveal">
+      <figure class="feature-media">
+        <img
+          src="./assets/creatives/purnea-pond.webp?v=8"
+          alt="Quiet makhana pond outside Purnea"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+      </figure>
+      <div class="feature-copy">
+        <p class="eyebrow">01 · Origin</p>
+        <h2>Grown in the still ponds around Purnea.</h2>
+        <p>
+          Makhana rises from Purnea floodplain ponds. The crop moves from water to courtyard
+          with the patience it asks for, before any roast begins.
+        </p>
+        <ul class="tick-list">
+          <li>Seasonal crop from Purnea wetlands</li>
+          <li>Hand-sorted seeds</li>
+          <li>Grower relationships rooted in Purnea</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cinema reveal" aria-label="Drying yard in Purnea">
+      <figure class="cinema-frame">
+        <img
+          src="./assets/creatives/dry-yard.webp?v=8"
+          alt="Makhana seeds drying in a Purnea courtyard"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <figcaption>
+          <span>Sun over Purnea</span>
+          <strong>Slow air and courtyard sun take the moisture before the fire ever starts.</strong>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="craft" class="feature feature-flip reveal">
+      <figure class="feature-media">
+        <img
+          src="./assets/creatives/roast-close.webp?v=8"
+          alt="Makhana roasting over a clay hearth in Purnea"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+      </figure>
+      <div class="feature-copy">
+        <p class="eyebrow">02 · Craft</p>
+        <h2>Popped over clay heat, not drowned in oil.</h2>
+        <p>
+          In Purnea, small batches hit the karahi until each seed opens crisp and white.
+          No shortcuts, no industrial fry. Just fire, timing, and a clean finish.
+        </p>
+        <ul class="tick-list">
+          <li>Clay chulha roast profiles</li>
+          <li>Batch notes for crunch and color</li>
+          <li>Finished light enough for daily bowls</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="path" class="path reveal">
+      <div class="section-head">
+        <p class="eyebrow">Pond to pouch</p>
+        <h2>Four quiet steps from Purnea water to your shelf.</h2>
+      </div>
+      <ol class="path-grid">
+        <li>
+          <span class="path-num">01</span>
+          <h3>Harvest</h3>
+          <p>Pods lifted from Purnea ponds when the seed is ready.</p>
+        </li>
+        <li>
+          <span class="path-num">02</span>
+          <h3>Dry</h3>
+          <p>Slow air and sun reduce moisture before the fire.</p>
+        </li>
+        <li>
+          <span class="path-num">03</span>
+          <h3>Roast</h3>
+          <p>Clay heat pops each seed into a light white crunch.</p>
+        </li>
+        <li>
+          <span class="path-num">04</span>
+          <h3>Pack</h3>
+          <p>Sealed for cafés, shelves, and evening rituals at home.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="ritual" class="mosaic reveal">
+      <div class="section-head">
+        <p class="eyebrow">03 · Ritual</p>
+        <h2>Made for bowls, chai hours, and quiet crunch.</h2>
+      </div>
+      <div class="mosaic-grid">
+        <figure class="tile tile-wide">
+          <img
+            src="./assets/creatives/bowl-linen.webp?v=8"
+            alt="Bowl of roasted Purnea makhana on linen"
+            width="1600"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>
+            <strong>Everyday bowl</strong>
+            <span>Plain roast, evening salt, or a warm spice dust.</span>
+          </figcaption>
+        </figure>
+        <figure class="tile">
+          <img
+            src="./assets/creatives/ritual-spread.webp?v=8"
+            alt="Chai and makhana evening spread"
+            width="1200"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>
+            <strong>With chai</strong>
+            <span>The classic Purnea pause, made shelf-ready.</span>
+          </figcaption>
+        </figure>
+        <figure class="tile">
+          <img
+            src="./assets/creatives/chai-counter.webp?v=8"
+            alt="Café counter with chai and Purnea makhana"
+            width="1200"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption>
+            <strong>On the counter</strong>
+            <span>Clean packs for retail, gifting, and cafés.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="grades" class="grades reveal">
+      <div class="section-head">
+        <p class="eyebrow">04 · Grades</p>
+        <h2>Sorted by suta so your line gets the size it needs.</h2>
+        <p class="section-lede">From Purnea roast batches we grade for retail shelves, seasoning lines, and kitchen bulk. Ask for the suta that matches your use.</p>
+      </div>
+      <div class="grades-grid">
+        <article class="grade-card">
+          <img src="./assets/creatives/grade-platinum.webp?v=8" alt="Platinum jumbo roasted makhana in a ceramic bowl" width="1200" height="800" loading="lazy" />
+          <div>
+            <p class="grade-tag">Platinum · 6+ suta</p>
+            <h3>Jumbo white</h3>
+            <p>Largest, brightest kernels for premium retail, gifting, and export-facing packs.</p>
+          </div>
+        </article>
+        <article class="grade-card">
+          <img src="./assets/creatives/grade-gold.webp?v=8" alt="Gold standard roasted makhana on teak" width="1200" height="800" loading="lazy" />
+          <div>
+            <p class="grade-tag">Gold · 5+ suta</p>
+            <h3>Seasoning ready</h3>
+            <p>Uniform crunch for flavored lines, café bowls, and automated seasoning.</p>
+          </div>
+        </article>
+        <article class="grade-card">
+          <img src="./assets/creatives/grade-silver.webp?v=8" alt="Silver commercial roasted makhana in terracotta" width="1200" height="800" loading="lazy" />
+          <div>
+            <p class="grade-tag">Silver · 4+ suta</p>
+            <h3>Kitchen bulk</h3>
+            <p>Dense, high-nutrition grade for flour, commercial kitchens, and value bulk.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="nutrition" class="nutrition reveal">
+      <div class="nutrition-grid">
+        <figure class="nutrition-media">
+          <img
+            src="./assets/creatives/nutrition-light.webp?v=8"
+            alt="Light bowl of roasted makhana for everyday nutrition"
+            width="1600"
+            height="900"
+            loading="lazy"
+          />
+        </figure>
+        <div class="nutrition-copy">
+          <p class="eyebrow">Healthy numbers</p>
+          <h2>A Purnea snack that stays light on the day.</h2>
+          <p>Roasted makhana is naturally clean fuel: protein-forward, gluten-free, and easy to keep in rotation without the greasy finish.</p>
+          <ul class="nutrition-list">
+            <li>
+              <strong>High protein</strong>
+              <span>Steady fuel for workdays and post-workout bowls</span>
+            </li>
+            <li>
+              <strong>Low glycemic</strong>
+              <span>Slow energy without the sugar crash</span>
+            </li>
+            <li>
+              <strong>0% trans fat</strong>
+              <span>Heart-friendly crunch when roasted clean</span>
+            </li>
+            <li>
+              <strong>Gluten-free</strong>
+              <span>Naturally inclusive for most menus</span>
+            </li>
+            <li>
+              <strong>Mineral rich</strong>
+              <span>Potassium, iron, magnesium, calcium, antioxidants</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="why reveal">
+      <div class="section-head">
+        <p class="eyebrow">Why it holds</p>
+        <h2>Light enough for every day. Serious enough for a Purnea brand story.</h2>
+      </div>
+      <div class="why-grid">
+        <article>
+          <h3>Clean nutrition</h3>
+          <p>Naturally light, protein-forward, and easy to keep in rotation without the greasy finish.</p>
+        </article>
+        <article>
+          <h3>Origin you can name</h3>
+          <p>Not “assorted fox nuts.” A wetland crop from Purnea with a season and a roast method.</p>
+        </article>
+        <article>
+          <h3>Menu flexible</h3>
+          <p>Works plain, spiced, in trail mixes, dessert crumbles, or as the house evening snack.</p>
+        </article>
+        <article>
+          <h3>Wholesale ready</h3>
+          <p>Bulk and branded formats for retailers, cafés, hotels, and gifting programs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="packs" class="packs reveal">
+      <div class="packs-copy">
+        <p class="eyebrow">05 · Packs</p>
+        <h2>Formats for homes, counters, and cartons.</h2>
+        <p>Start with a roast profile and pack size. We will match lead times from our Purnea roast to your shelf or menu calendar.</p>
+        <button type="button" class="btn solid" data-open="inquire">Request a line sheet</button>
+      </div>
+      <div class="packs-list">
+        <article>
+          <h3>Home pouches</h3>
+          <p>100g · 250g roasted makhana for everyday ritual.</p>
+        </article>
+        <article>
+          <h3>Café bulk</h3>
+          <p>Larger packs for chai counters and sharing bowls.</p>
+        </article>
+        <article>
+          <h3>Gift tins</h3>
+          <p>Seasonal sets with a Purnea origin card and roast note.</p>
+        </article>
+        <article>
+          <h3>Private label</h3>
+          <p>Your brand, our Purnea wetland roast. MOQs on inquire.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="invite" class="invite reveal">
+      <div class="invite-copy">
+        <p class="eyebrow">Next</p>
+        <h2>Bring Purnea wetlands onto your shelf.</h2>
+        <p>Tell us city, volume, and whether you need retail, café, or gifting. We will reply with roast options and timing.</p>
+        <div class="invite-actions">
+          <a class="btn solid" href="https://wa.me/916201896196" target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+          <button type="button" class="btn ghost dark" data-open="inquire">Start an inquiry</button>
+          <button type="button" class="btn ghost dark" data-open="story">Read our craft note</button>
+        </div>
+      </div>
+      <figure class="invite-media">
+        <img
+          src="./assets/creatives/pack-table.webp?v=8"
+          alt="Kosi Veda packs by a wetland window"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div>
+      <strong>Kosi Veda</strong>
+      <p>Makhana from Purnea wetlands</p>
+      <p class="foot-contact">
+        <a href="https://wa.me/916201896196" target="_blank" rel="noopener noreferrer">WhatsApp +91 62018 96196</a>
+        <a href="tel:+916201896196">Call</a>
+      </p>
+    </div>
+    <div class="foot-links">
+      <a href="#origin">Origin</a>
+      <a href="#grades">Grades</a>
+      <a href="#packs">Packs</a>
+      <button type="button" data-open="inquire">Inquire</button>
+    </div>
+  </footer>
+
+  <a
+    class="wa-fab"
+    href="https://wa.me/916201896196?text=Hi%20Kosi%20Veda%2C%20I%20want%20to%20inquire%20about%20Purnea%20makhana."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22">
+      <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <dialog id="dialog-story" class="sheet">
+    <form method="dialog">
+      <header>
+        <h3>Craft note</h3>
+        <button value="close" aria-label="Close">×</button>
+      </header>
+      <p>Kosi Veda is a makhana house rooted in Purnea. Growers still pull lotus pods by hand. We roast in small clay-fired batches so the seed stays light, white, and crisp.</p>
+      <p>The brand is for shelves and menus that want clean snacking with a place you can point to on a map: Purnea.</p>
+    </form>
+  </dialog>
+
+  <dialog id="dialog-inquire" class="sheet">
+    <form method="dialog">
+      <header>
+        <h3>Inquire</h3>
+        <button value="close" aria-label="Close">×</button>
+      </header>
+      <p>Wholesale, private label, or gifting. Share quantity and city.</p>
+      <label>
+        Email
+        <input type="email" name="email" placeholder="you@brand.com" autocomplete="email" />
+      </label>
+      <label>
+        Note
+        <textarea name="note" rows="4" placeholder="Retail / café / gifting, pack size and city"></textarea>
+      </label>
+      <button class="btn solid" value="close" type="submit">Send (demo)</button>
+    </form>
+  </dialog>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
