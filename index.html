@@ -23,11 +23,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,650;0,9..144,700;1,9..144,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=11" />
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
-<body>
+<body class="home">
   <div id="stage-loader" aria-live="polite">
     <p class="loader-brand">Kosi Veda</p>
     <p class="loader-note">From Purnea wetlands…</p>
@@ -70,25 +70,23 @@
   <section id="top" class="hero-track">
     <div class="hero" aria-label="Hero">
       <div class="hero-media" id="hero-media">
-        <video
-          id="hero-video"
-          class="hero-video"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="auto"
-          poster="./assets/creatives/hero-pond.webp?v=8"
-          aria-label="Misty makhana pond near Purnea at dawn"
-        >
-          <source src="./assets/video/hero-wetland-v2.mp4" type="video/mp4" />
-        </video>
+        <img
+          id="hero-img"
+          src="./assets/creatives/hero-kosi-sunrise.webp"
+          alt="Sunrise over a wide pond covered in large round leaves"
+          width="1672"
+          height="941"
+          fetchpriority="high"
+        />
         <div class="hero-veil" aria-hidden="true"></div>
       </div>
       <div class="hero-copy">
-        <p class="hero-eyebrow">Makhana · Purnea, Bihar</p>
-        <h1>Kosi Veda <span class="hero-sub">Raw makhana wholesale</span></h1>
+        <h1>Kosi Veda</h1>
         <p class="hero-lede">Bulk raw makhana from Purnea, sorted by suta grade, for wholesalers, retailers and food businesses.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn hero-primary" data-open="inquire">Request a quote</button>
+          <a class="btn hero-secondary" href="#grades">View grades</a>
+        </div>
       </div>
       <a class="hero-scroll" href="#story">Scroll</a>
     </div>
@@ -168,13 +166,18 @@
 
     <section id="craft" class="feature feature-flip reveal">
       <figure class="feature-media">
-        <img
-          src="./assets/creatives/roast-close.webp?v=8"
-          alt="Makhana roasting over a clay hearth in Purnea"
-          width="1600"
-          height="900"
-          loading="lazy"
-        />
+        <video
+          class="play-in-view"
+          src="./assets/video/roast-stir.mp4?v=3"
+          poster="./assets/creatives/roast-stir-poster.webp?v=3"
+          aria-label="A woman stirring makhana seeds in an iron pan over a wood fire"
+          width="1280"
+          height="720"
+          muted
+          loop
+          playsinline
+          preload="none"
+        ></video>
       </figure>
       <div class="feature-copy">
         <p class="eyebrow">02 · The people</p>
@@ -489,6 +492,6 @@
     </form>
   </dialog>
 
-  <script src="./app.js?v=2" type="module"></script>
+  <script src="./app.js?v=5" type="module"></script>
 </body>
 </html>

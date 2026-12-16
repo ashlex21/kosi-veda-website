@@ -3,59 +3,12 @@ const reducedMotion =
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const track = document.querySelector(".hero-track");
-const heroMedia = document.getElementById("hero-video") || document.getElementById("hero-img");
+const heroMedia = document.getElementById("hero-img");
 const loader = document.getElementById("stage-loader");
 
-let p = 0;
-
-function clamp(n, a, b) {
-  return Math.max(a, Math.min(b, n));
-}
-
-function lerp(a, b, t) {
-  return a + (b - a) * t;
-}
-
-function heroProgress() {
-  if (!track) return 0;
-  const heroH = window.innerHeight;
-  const range = Math.max(1, track.offsetHeight - heroH);
-  return clamp(window.scrollY / range, 0, 1);
-}
-
-function render(progress) {
-  if (heroMedia && !reducedMotion) {
-    const y = progress * 48;
-    const scale = 1.08 - progress * 0.03;
-    heroMedia.style.transform = `translate3d(0, ${y}px, 0) scale(${scale})`;
-  }
-
-  const past = progress > 0.88 || window.scrollY > (track?.offsetHeight || 0) - 48;
+function updateChrome() {
+  const past = window.scrollY > (track?.offsetHeight || 0) - 80;
   document.body.classList.toggle("past-hero", past);
-}
-
-function ensureHeroVideo() {
-  const video = document.getElementById("hero-video");
-  if (!video) return;
-
-  if (reducedMotion) {
-    video.removeAttribute("autoplay");
-    video.pause();
-    return;
-  }
-
-  video.muted = true;
-  video.playsInline = true;
-  const play = () => video.play().catch(() => {});
-  if (video.readyState >= 2) play();
-  else video.addEventListener("canplay", play, { once: true });
-}
-
-function tick() {
-  const target = heroProgress();
-  p = reducedMotion ? target : lerp(p, target, 0.12);
-  render(p);
-  requestAnimationFrame(tick);
 }
 
 function wireUi() {
@@ -150,14 +103,31 @@ function wireReveal() {
   nodes.forEach((el) => io.observe(el));
 }
 
+function wireVideos() {
+  document.querySelectorAll("video.play-in-view").forEach((video) => {
+    if (reducedMotion || !("IntersectionObserver" in window)) {
+      video.controls = true;
+      return;
+    }
+    new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return video.pause();
+        video.play().catch(() => (video.controls = true));
+      },
+      { threshold: 0.25 },
+    ).observe(video);
+  });
+}
+
 async function boot() {
   wireUi();
   wireInquiry();
   wireNav();
   wireReveal();
-  ensureHeroVideo();
-  render(0);
-  requestAnimationFrame(tick);
+  wireVideos();
+  updateChrome();
+  window.addEventListener("scroll", updateChrome, { passive: true });
+  window.addEventListener("resize", updateChrome, { passive: true });
 
   const dismiss = () => loader?.classList.add("is-gone");
   setTimeout(dismiss, 700);
@@ -165,12 +135,6 @@ async function boot() {
   if (heroMedia) {
     await Promise.race([
       new Promise((resolve) => {
-        if (heroMedia.tagName === "VIDEO") {
-          if (heroMedia.readyState >= 2) return resolve();
-          heroMedia.addEventListener("loadeddata", resolve, { once: true });
-          heroMedia.addEventListener("error", resolve, { once: true });
-          return;
-        }
         if (heroMedia.complete && heroMedia.naturalWidth > 0) return resolve();
         heroMedia.addEventListener("load", resolve, { once: true });
         heroMedia.addEventListener("error", resolve, { once: true });
